@@ -12,6 +12,15 @@ public class Survei11 {
             }
         }
 
+        for (int i = 0; i < 10; i++) {
+            double total = 0;
+            for (int j = 0; j < 6; j++) {
+                total = total + survei[i][j];
+            }
+            double rataResponden = total / 6;
+            System.out.println("Rata-rata responden ke-" + (i + 1) + " = " + rataResponden);
+        }
+
         sc.close();
     }
 }
