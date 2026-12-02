@@ -1,0 +1,17 @@
+import java.util.Scanner;
+
+public class Survei11 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int[][] survei = new int[10][6];
+
+        for (int i = 0; i < 10; i++) {
+            for (int j = 0; j < 6; j++) {
+                System.out.print("Responden ke-" + (i + 1) + ", Pertanyaan ke-" + (j + 1) + ": ");
+                survei[i][j] = sc.nextInt();
+            }
+        }
+
+        sc.close();
+    }
+}
